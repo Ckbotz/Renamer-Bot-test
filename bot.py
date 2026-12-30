@@ -2,7 +2,7 @@ import logging
 
 from cbgram import Client
 
-from config import ADMIN_IDS, API_HASH, API_ID, BOT_TOKEN
+from config import API_HASH, API_ID, BOT_TOKEN
 from webserver import run_webserver
 
 logging.basicConfig(
@@ -42,6 +42,4 @@ app = RenamerBot()
 
 
 if __name__ == "__main__":
-    if not (API_ID and API_HASH and BOT_TOKEN and ADMIN_IDS):
-        raise SystemExit("Set API_ID, API_HASH, BOT_TOKEN and ADMIN_IDS")
     app.run()
