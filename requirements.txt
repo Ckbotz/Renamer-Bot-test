@@ -1,0 +1,5 @@
+cbgram==3.1.11
+cbcrypto==0.8.4
+aiohttp
+Pillow
+hachoir
